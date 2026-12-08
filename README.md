@@ -15,6 +15,7 @@ If the components do not fit properly into the slots, it can be moved into the s
 ##PROCEDURE:
  1. A new design was opened in the Design workspace, and a New Sketch was started on the Top (XY) Plane.
  2. The outline of the base plate was drawn with the Line tool, and the horizontal centre line was placed along the X-axis (origin line). 
+ 
  <img width="660" height="257" alt="Screenshot 2026-12-08 140039" src="https://github.com/user-attachments/assets/5043e392-8090-4aeb-a940-435365fa5595" />
 
  3. Using the Sketch Dimension tool, the top edge was dimensioned as 22.00mm, the slanted side edge as 20.00mm, and the vertical height from the origin line to the top edge as 17.60mm.
@@ -37,12 +38,14 @@ If the components do not fit properly into the slots, it can be moved into the s
  5. A Ø8.00mm circle was made concentric with the hole, so that the end of the arm was rounded. 
  6. Two Lines were drawn tangent to the Ø8.00mm arc, using the Tangent constraint, and extended toward the gear teeth. 
  7. Trim the excess line.
+ 
  <img width="478" height="102" alt="Screenshot 2026-12-08 133233" src="https://github.com/user-attachments/assets/359692db-d58f-4997-b87f-947a2d8afcd3" />
 
  8. The arm outline was closed at the gear end so that it followed the tooth profile. Finish Sketch was then clicked.
  9. The Extrude command was used, and the arm profile was selected. 
  10. Distance was set to −3.00 mm so that the arm lay in the same thickness as the gear. 
  11. Operation was set to Join, and OK was clicked. The arm and the gear became a single body. 
+
 <img width="438" height="212" alt="Screenshot 2026-12-08 135735" src="https://github.com/user-attachments/assets/5afdde99-d9ff-4a01-9d0c-5922fb9a5fca" />
 
  Gear join (sketch 3): 
@@ -54,6 +57,8 @@ If the components do not fit properly into the slots, it can be moved into the s
  5. The gear join profile was selected in the Extrude command.
  6. Distance was set to 3 mm, and Operation was set to New Body. 
  7. OK was clicked, and the body was renamed GEAR JOIN:1.
+ 
+ 
  <img width="350" height="166" alt="Screenshot 2026-12-08 135747" src="https://github.com/user-attachments/assets/9e9173d8-4229-4649-9ab7-f4318503096f" />
 
  Clamp (sketch 4):
@@ -71,9 +76,13 @@ If the components do not fit properly into the slots, it can be moved into the s
  3. In the Assemble panel, Joint was used to define the connections. The gears were meshed with each other, and the gear, link and clamp were connected using revolute joints at the Ø3.00mm holes. 4. While you are in the joint constraint, select the edges of the 2 joints and, go to motion, and set motion to revolute along the z-axis.
  
  RESULT:
+
+
 <img width="772" height="385" alt="Screenshot 2026-12-08 133855" src="https://github.com/user-attachments/assets/13e923a9-ad03-486b-9102-a9bd14da02f9" />
 
  
  OUTPUT:
+
+
 Thus, a design of various parts of a mechanical component and assemble it using a bottomup approach in orthographic view has been done
  
